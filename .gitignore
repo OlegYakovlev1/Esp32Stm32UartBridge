@@ -1,0 +1,22 @@
+# ===== Build output =====
+# PlatformIO / ESP-IDF (EspUART)
+.pio/
+# ESP-IDF components fetched from the registry (restored via dependencies.lock)
+managed_components/
+# STM32CubeIDE (StmUART)
+Debug/
+Release/
+
+# ===== IDE / editor (local, machine-specific) =====
+.vscode/
+# CubeIDE per-user debug launch config (often contains absolute paths)
+*.launch
+
+# ===== Claude Code tooling =====
+.claude/
+memory/
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db
+desktop.ini
